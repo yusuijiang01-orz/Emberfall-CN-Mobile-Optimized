@@ -1,0 +1,154 @@
+/* Chinese typography: system CJK fallback, original Latin fonts remain. */
+:root{--read:"Jersey 20","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;--caption:var(--read)}
+:root.smoothFont{--read:BodyText,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;--caption:var(--read)}
+:lang(zh-CN) article h2,:lang(zh-CN) .lobbySheet h2,:lang(zh-CN) .gateName strong,:lang(zh-CN) #className,:lang(zh-CN) #zone,:lang(zh-CN) #quest strong{font-family:Cinzel,"PingFang SC","Microsoft YaHei","Noto Serif CJK SC",serif;letter-spacing:0}
+#mobileInteract,#mobileVitals,#rotateNotice,#mobileSwitch{display:none}
+.mobile-rpg{--head:52px;--dial:76px;--pad:9px;--action:52px;--west:max(env(safe-area-inset-left),10px);--east:max(env(safe-area-inset-right),10px);--top:max(env(safe-area-inset-top),8px);--base:max(env(safe-area-inset-bottom),8px);--ctrl:clamp(44px,12.3dvh,61px);--cluster:calc(var(--ctrl)*3.55);--joy:clamp(96px,30dvh,142px)}
+.mobile-rpg #interface{zoom:var(--ui-scale);background:linear-gradient(#07091050,transparent 19%,transparent 79%,#07091045)}
+.mobile-rpg #hero{top:var(--top);left:var(--west)}
+.mobile-rpg #hero .identity{margin-left:-9px;padding:4px 10px 25px 12px;min-width:95px}
+.mobile-rpg #heroName{font-size:14px;max-width:130px;line-height:1.25}
+.mobile-rpg #className{font-size:10px;margin-top:1px}
+.mobile-rpg #hero #progressTip,.mobile-rpg #compass #watchTip{display:none}
+.mobile-rpg #mobileVitals{display:grid;position:absolute;z-index:2;left:calc(var(--west) + 49px);top:calc(var(--top) + 33px);width:clamp(118px,18vw,160px);gap:3px;pointer-events:none;filter:drop-shadow(0 2px 3px #000b)}
+.mobile-rpg #mobileVitals>div{height:14px;position:relative;background:linear-gradient(#080910,#17131b);border:3px solid transparent;border-image:var(--brass) 7 / 4px / 0 round;box-shadow:inset 0 0 0 1px #08060b,0 1px 3px #000;overflow:hidden;image-rendering:pixelated}
+.mobile-rpg #mobileVitals i{display:block;height:100%;width:100%;background:repeating-linear-gradient(90deg,#ffffff16 0 1px,transparent 1px 9px),linear-gradient(#f47b5b 0%,#c63e39 45%,#751b29 100%);box-shadow:inset 0 1px #fff6,inset 0 -2px #17080b88;transition:width .12s linear}
+.mobile-rpg #mobileVitals .mobile-mana i{background:repeating-linear-gradient(90deg,#ffffff18 0 1px,transparent 1px 9px),linear-gradient(#8be4ff 0%,#438acb 48%,#203b79 100%)}
+.mobile-rpg #mobileVitals .mobile-xp{height:5px;border-width:2px}.mobile-rpg #mobileVitals .mobile-xp i{background:repeating-linear-gradient(90deg,#fff4b6 0 1px,transparent 1px 8px),linear-gradient(#ffe9a0,#b77b36);box-shadow:0 0 5px #f8c36a88}
+.mobile-rpg #mobileVitals span{position:absolute;inset:0;text-align:center;font:9px/10px "PingFang SC","Microsoft YaHei",sans-serif;color:#fff4dc;text-shadow:1px 1px 0 #09060b,-1px 0 1px #09060b;letter-spacing:.02em}
+.mobile-rpg #quest{top:calc(var(--top) + 70px);left:var(--west);max-width:min(25vw,220px);padding:5px 8px 5px 25px;gap:2px}
+.mobile-rpg #quest strong,.mobile-rpg #quest span{font-size:11px;line-height:1.3}
+.mobile-rpg #navigation{top:var(--top);right:var(--east);flex-direction:column;align-items:flex-end;gap:2px}
+.mobile-rpg #compass{width:var(--dial)}.mobile-rpg #map{width:var(--dial);height:var(--dial)}.mobile-rpg #zone{font-size:10px;max-width:90px}
+.mobile-rpg #tools{flex-direction:row;padding:0;gap:5px}.mobile-rpg #tools .tool{width:34px;height:34px}
+.mobile-rpg #herald{top:var(--top);left:25%;right:25%;gap:3px}.mobile-rpg #herald strong,.mobile-rpg #herald b{font-size:14px}.mobile-rpg #herald span{font-size:12px}
+.mobile-rpg #bar,.mobile-rpg #bar.withEcho{--u:1.5px;--action:var(--ctrl);--cast:1px;position:absolute;left:auto;right:var(--east);bottom:var(--base);transform:none;width:var(--cluster);height:calc(var(--ctrl)*3.15);min-width:0;padding:0;display:block;filter:none;z-index:5;pointer-events:none}
+.mobile-rpg #bar .orb,.mobile-rpg #bar .casting{display:none}
+.mobile-rpg #belt{position:static;width:100%;height:100%;padding:0;display:block;pointer-events:none}
+.mobile-rpg #skills{position:absolute;inset:0;display:block;pointer-events:none}
+.mobile-rpg #skills .action,#mobileInteract{position:absolute;display:grid;place-items:center;width:var(--ctrl);height:var(--ctrl);border:2px solid #d9b879;border-radius:50%;background:radial-gradient(ellipse at 42% 27%,#68514be8 0%,#30242be8 42%,#111522f2 76%);box-shadow:0 0 0 2px #100d13,0 0 0 3px #80603f99,inset 0 0 0 2px #302b32,inset 0 0 0 4px #11121b,0 4px 7px #000b;pointer-events:auto;touch-action:none;overflow:hidden;transform:none;image-rendering:pixelated}
+.mobile-rpg #skills .action .icon{width:74%;max-height:76%;filter:drop-shadow(1px 2px 0 #07070c)}.mobile-rpg #skills kbd{display:none}
+.mobile-rpg #skills [data-key="f"]{width:calc(var(--ctrl)*1.35);height:calc(var(--ctrl)*1.35);right:0;bottom:calc(var(--ctrl)*.22);border:2px solid #f4cf8b;background:radial-gradient(ellipse at 40% 25%,#9b6643ed,#59352f 48%,#211725ef 78%);box-shadow:0 0 0 2px #130c11,0 0 0 4px #9b673e88,inset 0 0 0 2px #e3b66b66,inset 0 -5px 9px #09060bbd,0 5px 10px #000c}
+.mobile-rpg #skills [data-key="q"]{right:calc(var(--ctrl)*1.47);bottom:calc(var(--ctrl)*1.02)}
+.mobile-rpg #skills [data-key="r"]{right:calc(var(--ctrl)*.36);bottom:calc(var(--ctrl)*1.83)}
+.mobile-rpg #skills [data-key=" "]{right:calc(var(--ctrl)*1.47);bottom:0}
+.mobile-rpg #skills [data-key="1"]{right:calc(var(--ctrl)*2.59);bottom:0;width:calc(var(--ctrl)*.85);height:calc(var(--ctrl)*.85)}
+.mobile-rpg #skills [data-key="x"]{right:calc(var(--ctrl)*2.53);bottom:calc(var(--ctrl)*1.14);width:calc(var(--ctrl)*.85);height:calc(var(--ctrl)*.85)}
+.mobile-rpg #skills [data-key="f"]:after,.mobile-rpg #skills [data-key=" "]:after,.mobile-rpg #skills [data-key="1"]:after,.mobile-rpg #skills [data-key="q"]:after,.mobile-rpg #skills [data-key="r"]:after,.mobile-rpg #skills [data-key="x"]:after{position:absolute;bottom:3px;left:0;right:0;text-align:center;font:10px/1 "PingFang SC","Microsoft YaHei",sans-serif;color:#fff0c7;text-shadow:0 1px 3px #000;pointer-events:none;background:none;width:auto;height:auto;transform:none}
+.mobile-rpg #skills [data-key="f"]:after{content:"普攻"}.mobile-rpg #skills [data-key=" "]:after{content:"闪避"}.mobile-rpg #skills [data-key="1"]:after{content:"药水"}.mobile-rpg #skills [data-key="q"]:after{content:"技能一"}.mobile-rpg #skills [data-key="r"]:after{content:"技能二"}.mobile-rpg #skills [data-key="x"]:after{content:"回响"}
+.mobile-rpg #skills [data-unlock]{border-color:#82715a;background:#161720e6}.mobile-rpg #skills .action:active,.mobile-rpg #skills .action:focus-visible{filter:brightness(1.4)}
+.mobile-rpg #skills .action .recast{border-radius:50%;overflow:hidden}.mobile-rpg #skills .action .seconds{font-size:22px}.mobile-rpg #skills #count,.mobile-rpg #skills #echoCount{right:3px;top:3px;bottom:auto;font-size:13px}
+.mobile-rpg #leftItems,.mobile-rpg #rightItems{position:fixed;display:flex;flex-direction:row;gap:6px;bottom:auto;left:auto;right:auto;margin:0;top:var(--top);pointer-events:none}
+.mobile-rpg #leftItems{right:calc(var(--east) + var(--dial) + 89px)}.mobile-rpg #rightItems{right:calc(var(--east) + var(--dial) + 6px)}
+.mobile-rpg #leftItems .tool,.mobile-rpg #rightItems .tool{width:36px;height:36px;pointer-events:auto}.mobile-rpg #bar .tool:after,.mobile-rpg #beltTip{display:none!important}
+.mobile-rpg #joystick{position:absolute;left:calc(var(--west) + var(--joy)*.66)!important;top:auto!important;bottom:calc(var(--base) + 9px);width:var(--joy);height:var(--joy);transform:translateX(-50%);pointer-events:auto;touch-action:none;z-index:6;opacity:.88;background:radial-gradient(circle at center,#2a293044 0 24%,#18202e70 25% 45%,#0d1522dc 67%),repeating-conic-gradient(from 0deg,#d1b47b18 0 1deg,transparent 1deg 45deg);border:2px solid #c7b188d9;box-shadow:0 0 0 3px #0b0d17a0,0 0 0 4px #7256388c,inset 0 0 0 6px #17192260,inset 0 0 20px #000a}
+.mobile-rpg #joystick[hidden]{display:block}.mobile-rpg #joystick i{width:38%;height:38%;left:31%;top:31%;background:radial-gradient(circle at 35% 28%,#c8a879,#967b5b 34%,#302b32 78%);border:2px solid #e4c797;box-shadow:0 0 0 2px #100e15,inset 0 0 0 2px #e2c28b66,0 3px 8px #000c;pointer-events:none}.mobile-rpg #joystick span{position:absolute;bottom:7px;left:0;right:0;text-align:center;font-size:11px;pointer-events:none;color:#eee0c3}.mobile-rpg #joystick.engaged{opacity:1}
+.mobile-rpg #mobileInteract{display:grid;right:calc(var(--east) + var(--ctrl)*3.72);bottom:calc(var(--base) + 5px);z-index:6;width:calc(var(--ctrl)*.86);height:calc(var(--ctrl)*.86);grid-template-rows:1fr 15px;opacity:.66}.mobile-rpg #mobileInteract.nearby{opacity:1;border-color:#f8d893;box-shadow:0 0 12px #ffcb5577}.mobile-rpg #mobileInteract span{font-size:24px;line-height:1}.mobile-rpg #mobileInteract b{font-size:10px;line-height:1}
+.mobile-rpg #hint,.mobile-rpg #bar:has(.unspent)~#hint{bottom:calc(var(--base) + 6px);max-width:35vw;font:12px/1.3 var(--read);left:43%;padding:4px 9px;pointer-events:none}
+.mobile-rpg #interface:has(#panel:not([hidden])) #joystick,.mobile-rpg #interface:has(#panel:not([hidden])) #mobileInteract{visibility:hidden;pointer-events:none}
+.mobile-rpg #panel{z-index:30}.mobile-rpg #panel article{max-height:calc(100dvh / var(--ui-scale) - 16px);max-width:calc(100vw / var(--ui-scale) - 32px);overflow:auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#b18a58 #121018}.mobile-rpg article :is(button,select,input){min-height:36px}.mobile-rpg article{font-size:15px}.mobile-rpg article h2{font-size:20px}
+.mobile-rpg #world{cursor:default}.mobile-rpg #acquired{bottom:calc(var(--base) + 55px);left:47%;max-width:30vw}.mobile-rpg .tag{font-size:12px}
+@media(orientation:landscape){.mobile-rpg .gateLobby{display:block;height:100dvh;--center:28%;--gap:6px}.mobile-rpg .vista,.mobile-rpg .gateScene{position:absolute;width:100%;height:100%}.mobile-rpg .gateCradle{position:absolute;right:1%;top:0;width:49%;height:100%;overflow:auto;align-items:safe center;padding:8px max(8px,env(safe-area-inset-right)) 8px 8px;touch-action:pan-y}.mobile-rpg .lobbySheet{width:100%;max-width:420px;padding:9px 12px 3px}.mobile-rpg .lobbyMark{width:30%;top:5%;left:3%}.mobile-rpg .lobbyMark span{font-size:13px}.mobile-rpg .gateName{display:block;top:91%}.mobile-rpg .gateName strong{font-size:18px}.mobile-rpg .gateName span{display:none}.mobile-rpg .lobbySheet h2{font-size:20px;margin:0 0 5px}.mobile-rpg .lobbyClass{padding:3px 0;gap:2px}.mobile-rpg .lobbyClass canvas{max-width:48px}.mobile-rpg .lobbySkill kbd{display:none}.mobile-rpg .lobbyPrimary,.mobile-rpg .lobbySecondary{min-height:36px}.mobile-rpg .lobbySheet input{font-size:16px}.mobile-rpg .lobbyTools button{min-height:32px}}
+@media(orientation:portrait){.mobile-rpg #rotateNotice{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:18px;padding:28px;background:radial-gradient(#292637,#090c16);color:#f9e4b8;font:17px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}.mobile-rpg #rotateNotice svg{width:96px;height:96px}.mobile-rpg #rotateNotice strong{font-size:25px}.mobile-rpg #rotateNotice small{color:#bfb5a4}.mobile-rpg #rotateNotice button{padding:10px 18px;border:1px solid #c39b63;border-radius:4px;pointer-events:auto}}
+#joystick span{display:none}.mobile-rpg #joystick span{display:block}
+.lobbyMark span{font-family:Cinzel,"PingFang SC","Microsoft YaHei","Noto Serif CJK SC",serif;letter-spacing:.08em}
+.mobile-rpg .lobbyMark span{font-size:14px}
+
+
+/* Four complete archetypes; retain the skill preview's three-column rhythm. */
+@media(min-width:681px){.mobile-rpg .classPicker{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(orientation:landscape) and (max-height:480px){
+  .mobile-rpg #panel{padding:6px}
+  .mobile-rpg #panel article{max-height:calc(100dvh / var(--ui-scale) - 12px);max-width:calc(100vw / var(--ui-scale) - 20px);padding:8px 10px 10px}
+  .mobile-rpg #panel article.ledger{padding:0 10px 8px}
+  .mobile-rpg #panel article.ledger header{height:45px;margin:0 0 4px}
+  .mobile-rpg #panel article.ledger header h2{font-size:18px}
+  .mobile-rpg #panel article.ledger .vaultColumns{gap:12px}
+  .mobile-rpg #panel article.ledger .vaultCaption{height:28px;margin-bottom:3px}
+  .mobile-rpg #panel article.ledger .vaultCaption h3{font-size:18px}
+  .mobile-rpg #panel article.ledger .wornGrid{gap:5px;padding:4px}
+  .mobile-rpg #panel article.ledger .pack{max-height:calc(100dvh / var(--ui-scale) - 205px);overflow:auto}
+  .mobile-rpg #panel article.heroBook{padding:0 8px 8px}
+  .mobile-rpg #panel article.heroBook header{height:43px;margin:0 0 4px}
+  .mobile-rpg #panel article.heroBook header h2{font-size:18px}
+  .mobile-rpg #panel article.heroBook .rankBar{gap:3px 5px;padding-block:0 4px}
+  .mobile-rpg #panel article.heroBook .rankBalance{font-size:17px;gap:7px}
+  .mobile-rpg #panel article.heroBook .skillTree,.mobile-rpg #panel article.heroBook .characterBody{gap:6px}
+  .mobile-rpg #panel article.heroBook .treeMap{--stone:clamp(54px,12cqw,76px);min-height:calc(3 * var(--stone) + 36px)}
+  .mobile-rpg #panel article.heroBook .skillSheet{gap:4px;padding:5px}
+  .mobile-rpg #panel article.heroBook .attribute{gap:3px 6px;padding:5px}
+  .mobile-rpg #panel article.heroBook .statSteps button{width:33px;height:34px}
+  .mobile-rpg #panel article.heroBook .nodeInfo p{font-size:15px}
+  .mobile-rpg #panel article.heroBook .profileHeading strong{font-size:18px}
+  .mobile-rpg #panel article.heroBook .figureArch .paperdoll{margin:0 auto 3px}
+  .mobile-rpg #panel article.heroBook .figureArch .poseControls button{min-height:29px}
+  .mobile-rpg .gateCradle{padding-block:5px}
+  .mobile-rpg .lobbySheet{padding:7px 10px 3px}
+  .mobile-rpg .lobbySheet h2{font-size:18px}
+  .mobile-rpg .lobbyClass{padding:2px 0;gap:1px}
+  .mobile-rpg .lobbyFace{width:min(72%,48px)}
+  .mobile-rpg .lobbyRule{margin:4px 0 3px}
+  .mobile-rpg .lobbySkill{gap:2px;padding:1px 0;font-size:15px}
+  .mobile-rpg .lobbySkill .icon{width:34px}
+  .mobile-rpg .lobbyPrimary{min-height:34px;margin-top:5px;font-size:17px}
+  .mobile-rpg .lobbySecondary{min-height:30px;margin-top:4px;font-size:15px}
+}
+@media(orientation:landscape) and (max-height:360px){
+  .mobile-rpg{--ctrl:clamp(40px,11.8dvh,48px);--joy:clamp(86px,29dvh,108px)}
+  .mobile-rpg #mobileVitals{top:calc(var(--top) + 30px);width:clamp(110px,17vw,142px)}
+  .mobile-rpg #quest{top:calc(var(--top) + 66px)}
+  .mobile-rpg #navigation{gap:0}
+  .mobile-rpg #compass,.mobile-rpg #map{width:68px;height:68px}
+  .mobile-rpg #tools .tool{width:30px;height:30px}
+}
+
+/* Landscape panels use the viewport as a fixed canvas; content fits inside it. */
+@media (orientation:landscape) and (max-height:520px) and (pointer:coarse){
+  .mobile-rpg #panel{padding: max(4px,env(safe-area-inset-top)) max(6px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left))}
+  .mobile-rpg #panel article{height:calc(100dvh / var(--ui-scale) - 12px);max-height:calc(100dvh / var(--ui-scale) - 12px);min-height:0;overflow:hidden;display:flex;flex-direction:column;touch-action:manipulation}
+  .mobile-rpg #panel article.ledger{width:min(946px,100%);padding:0 10px 7px}
+  .mobile-rpg #panel article.ledger header{flex:0 0 39px;height:39px;margin:0 0 3px}
+  .mobile-rpg #panel article.ledger .vaultColumns{flex:1 1 0;min-height:0;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:9px;overflow:hidden}
+  .mobile-rpg #panel article.ledger .vaultColumns:before{display:none}
+  .mobile-rpg #panel article.ledger .equipmentSide,.mobile-rpg #panel article.ledger .satchelSide{min-width:0;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+  .mobile-rpg #panel article.ledger .vaultCaption{flex:0 0 25px;height:25px;margin:0 0 2px}
+  .mobile-rpg #panel article.ledger .wornGrid{flex:1 1 0;min-height:0;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:3px;padding:3px}
+  .mobile-rpg #panel article.ledger .figureArch{display:flex;flex-direction:column;justify-content:center;min-height:0}
+  .mobile-rpg #panel article.ledger .figureArch .paperdoll{max-height:min(31dvh,145px);width:auto;max-width:100%;object-fit:contain}
+  .mobile-rpg #panel article.ledger .pack{flex:1 1 0;min-height:0;max-height:none;overflow:hidden;display:flex;flex-direction:column}
+  .mobile-rpg #panel article.ledger .packGridShell{flex:1 1 0;min-height:0;display:flex;align-items:stretch}
+  .mobile-rpg #panel article.ledger .equipmentGrid{height:100%;max-height:100%;aspect-ratio:auto;flex:1}
+  .mobile-rpg #panel article.ledger .packFoot{flex:0 0 27px;height:27px;margin:2px 0 0;font-size:16px}
+  .mobile-rpg #panel article.ledger .vaultActions{flex:0 0 auto;gap:5px}
+  .mobile-rpg #panel article.ledger .vaultActions button{min-height:34px;padding-block:4px}
+  .mobile-rpg #panel article.heroBook{width:min(968px,100%);padding:0 8px 6px}
+  .mobile-rpg #panel article.heroBook header{flex:0 0 37px;height:37px;margin:0 0 2px}
+  .mobile-rpg #panel article.heroBook .rankBar{flex:0 0 auto;gap:2px 5px;padding:0 0 3px}
+  .mobile-rpg #panel article.heroBook .skillTree,.mobile-rpg #panel article.heroBook .characterBody{flex:1 1 0;min-height:0;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:6px;overflow:hidden}
+  .mobile-rpg #panel article.heroBook .treeBoard,.mobile-rpg #panel article.heroBook .skillSheet,.mobile-rpg #panel article.heroBook .practiceFrame,.mobile-rpg #panel article.heroBook .attributes{min-height:0;overflow:hidden}
+  .mobile-rpg #panel article.heroBook .treeMap{--stone:clamp(43px,11dvh,58px);min-height:0;grid-template-rows:repeat(3,minmax(0,1fr))}
+  .mobile-rpg #panel article.heroBook .treeBoard{grid-template-rows:auto minmax(0,1fr);padding-bottom:4px}
+  .mobile-rpg #panel article.heroBook .skillSheet{gap:3px;padding:4px}
+  .mobile-rpg #panel article.heroBook .nodePreview canvas{width:min(100%,105px);max-height:20dvh;object-fit:contain}
+  .mobile-rpg #panel article.heroBook .nodeInfo{min-height:0;overflow:hidden}
+  .mobile-rpg #panel article.heroBook .nodeInfo p{font-size:14px;line-height:1.05}
+  .mobile-rpg #panel article.heroBook .treeActions button{min-height:34px;padding:4px}
+  .mobile-rpg #panel article.heroBook .characterBody{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+  .mobile-rpg #panel article.heroBook .practiceFrame{display:flex;flex-direction:column;justify-content:center}
+  .mobile-rpg #panel article.heroBook .profileHeading{min-height:30px;padding:0;font-size:16px}
+  .mobile-rpg #panel article.heroBook .rehearsal{max-height:37dvh;overflow:hidden}
+  .mobile-rpg #panel article.heroBook .rehearsal canvas{max-height:30dvh;object-fit:contain}
+  .mobile-rpg #panel article.heroBook .practiceNote{display:none}
+  .mobile-rpg #panel article.heroBook .attributes{grid-template-rows:auto repeat(3,minmax(0,1fr)) auto}
+  .mobile-rpg #panel article.heroBook .attribute{min-height:0;margin-bottom:3px;padding:3px 5px;gap:2px 5px}
+  .mobile-rpg #panel article.heroBook .attribute .insignia{width:34px;height:34px}
+  .mobile-rpg #panel article.heroBook .statSteps button{width:38px;height:38px}
+  .mobile-rpg #panel article.heroBook .statLines{gap:0 5px;padding:2px 5px}
+}
+@media (orientation:landscape) and (max-height:360px) and (pointer:coarse){
+  .mobile-rpg #panel article.ledger header,.mobile-rpg #panel article.heroBook header{flex-basis:32px;height:32px}
+  .mobile-rpg #panel article.ledger .vaultCaption{flex-basis:21px;height:21px}
+  .mobile-rpg #panel article.heroBook .rankBar{display:none}
+  .mobile-rpg #panel article.heroBook .treeMap{--stone:42px}
+  .mobile-rpg #panel article.heroBook .statSteps button{width:36px;height:36px}
+}

@@ -978,3 +978,5 @@ right-click|右键
 at the red crest|红色徽记处
 to return to town|返回城镇
 Press T to return to town|按 T 返回城镇
+
+Druid|德鲁伊
